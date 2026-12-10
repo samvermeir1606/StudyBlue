@@ -1,0 +1,18 @@
+{
+  "project": "Wero",
+  "name": "Woordenschat — De stad",
+  "description": "Wetenschap en techniek: woorden over de stad",
+  "icon": "🏙️",
+  "color": "#3A86FF",
+  "order": 10,
+  "cards": [
+    {"front": "het stadslandschap", "back": "Alles wat je in een stad ziet, zoals huizen, winkels, straten, pleinen en parken.", "image": "images/stad/stadslandschap.jpg"},
+    {"front": "het huisdier", "back": "Een dier dat bij mensen woont en waarvoor ze zorgen. Denk aan een hond, een kat of een cavia.", "image": "images/stad/huisdier.jpg"},
+    {"front": "de stadsvogel", "back": "Een vogel die in de stad leeft, zoals een duif of een mus. Hij vindt er eten en een plek om een nest te maken.", "image": "images/stad/stadsvogel.jpg"},
+    {"front": "het verkeer", "back": "Alle mensen en voertuigen die onderweg zijn. Denk aan auto's, bussen, fietsers en mensen die te voet gaan.", "image": "images/stad/verkeer.jpg"},
+    {"front": "de verlichting", "back": "Lampen die zorgen voor licht als het donker is. Straatlampen helpen je bijvoorbeeld om de weg goed te zien.", "image": "images/stad/verlichting.jpg"},
+    {"front": "de geveltuin", "back": "Een klein tuintje vlak tegen de buitenmuur van een huis of gebouw. Er groeien bijvoorbeeld bloemen of klimplanten.", "image": "images/stad/geveltuin.jpg"},
+    {"front": "de daktuin", "back": "Een tuin boven op het dak van een gebouw. Er kunnen bloemen, gras of zelfs groenten groeien.", "image": "images/stad/daktuin.jpg"},
+    {"front": "de biotoop", "back": "Een plek waar bepaalde planten en dieren leven. Een vijver met waterplanten, vissen en kikkers is bijvoorbeeld een biotoop.", "image": "images/stad/biotoop.jpg"}
+  ]
+}

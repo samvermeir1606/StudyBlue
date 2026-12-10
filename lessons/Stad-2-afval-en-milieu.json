@@ -1,0 +1,19 @@
+{
+  "project": "Wero",
+  "name": "Woordenschat — Afval en milieu",
+  "description": "Wetenschap en techniek: woorden over afval en het milieu",
+  "icon": "♻️",
+  "color": "#2A9D5C",
+  "order": 11,
+  "cards": [
+    {"front": "de behoefte", "back": "Iets wat je nodig hebt. Je hebt bijvoorbeeld water, eten, slaap en een veilige plek om te wonen nodig.", "image": "images/stad/behoefte.jpg"},
+    {"front": "het probleem", "back": "Iets dat niet goed gaat en waarvoor je een oplossing zoekt. Afval op straat is bijvoorbeeld een probleem.", "image": "images/stad/probleem.jpg"},
+    {"front": "de preventie", "back": "Zorgen dat een probleem niet ontstaat. Je voorkomt bijvoorbeeld afval door een drinkbus en een brooddoos te gebruiken.", "image": "images/stad/preventie.jpg"},
+    {"front": "het hergebruik", "back": "Een voorwerp opnieuw gebruiken, soms voor iets anders. Je gebruikt bijvoorbeeld een lege confituurpot als vaas.", "image": "images/stad/hergebruik.jpg"},
+    {"front": "recycleren", "back": "Van afval nieuw materiaal maken. Van dat materiaal maken we nieuwe spullen, zoals nieuw papier van oud papier.", "image": "images/stad/recycleren.jpg"},
+    {"front": "de recyclage", "back": "Afval wordt eerst veranderd in nieuw materiaal. Daarmee maken we nieuwe spullen, zoals een bloempot van oud plastic.", "image": "images/stad/recyclage.jpg"},
+    {"front": "het verbranden", "back": "Afval laten opbranden in een speciale oven. De warmte kan worden gebruikt om huizen te verwarmen of stroom te maken.", "image": "images/stad/verbranden.jpg"},
+    {"front": "het storten", "back": "Afval naar een speciale stortplaats brengen en daar achterlaten. Het afval wordt er verzameld en vaak afgedekt met aarde.", "image": "images/stad/storten.jpg"},
+    {"front": "milieuvriendelijk", "back": "Iets dat weinig schade doet aan de natuur. Bijvoorbeeld met de fiets naar school gaan of een tas opnieuw gebruiken.", "image": "images/stad/milieuvriendelijk.jpg"}
+  ]
+}

@@ -419,8 +419,17 @@ function normalizeCard(c, fileUrl, lessonId, type) {
     lessonId,
     raw: c,
   };
+  card.backHidden = hideWord(card.back, card.front);
   card.key = hash(`${card.front}␞${card.back}`);
   return card;
+}
+
+// "Een vijver ... is bijvoorbeeld een biotoop." → "... een …" so the explanation doesn't give the word away
+function hideWord(text, word) {
+  const stem = String(word || '').replace(/\([^)]*\)/g, '').replace(/^\s*(de|het|een|'t)\s+/i, '').trim();
+  if (stem.length < 4 || /\s/.test(stem) && stem.length > 30) return text;
+  const safe = stem.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  return String(text).replace(new RegExp(`(^|[^\\p{L}])${safe}\\p{L}*`, 'giu'), '$1…');
 }
 
 function normalizeFile(raw, file, fileUrl) {
@@ -1091,10 +1100,12 @@ function startSession(opts) {
   renderStudyFrame();
 }
 
-function sideOf(card, side) {
-  // side: 'q' (question) or 'a' (answer), taking "eerst de achterkant" into account
+function sideOf(card, side, asChoice = false) {
+  // side: 'q' (question) or 'a' (answer), taking "eerst de achterkant" into account.
+  // When the back is the question (or a quiz choice) the word itself is hidden in it.
+  const hide = (side === 'q' || asChoice) && card.backHidden;
   const front = { text: card.front, image: card.image, audio: card.audio, say: card.say };
-  const back = { text: card.back, image: card.backImage, audio: card.backAudio, say: '' };
+  const back = { text: hide ? card.backHidden : card.back, image: card.backImage, audio: card.backAudio, say: '' };
   return (side === 'q') !== session.reverse ? front : back;
 }
 
@@ -1333,7 +1344,7 @@ function attachSwipe(el) {
 
 function buildChoices(card) {
   const s = session;
-  const correct = sideOf(card, 'a').text;
+  const correct = sideOf(card, 'a', true).text;
   const seen = new Set([correct.trim().toLowerCase()]);
   const out = [];
   const add = t => {
@@ -1349,7 +1360,7 @@ function buildChoices(card) {
   }
   const sameLesson = shuffle(s.pool.filter(c => c !== card && c.lessonId === card.lessonId));
   const others = shuffle(s.pool.filter(c => c !== card && c.lessonId !== card.lessonId));
-  [...sameLesson, ...others].forEach(c => add(sideOf(c, 'a').text));
+  [...sameLesson, ...others].forEach(c => add(sideOf(c, 'a', true).text));
   return shuffle([correct, ...out]).map(text => ({ text, correct: text === correct }));
 }
 

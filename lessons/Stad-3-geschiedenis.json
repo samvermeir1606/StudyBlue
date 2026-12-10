@@ -1,0 +1,17 @@
+{
+  "project": "Wero",
+  "name": "Woordenschat — Geschiedenis",
+  "description": "Geschiedenis: woorden over vroeger en erfgoed",
+  "icon": "🏛️",
+  "color": "#9B5DE5",
+  "order": 12,
+  "cards": [
+    {"front": "het erfgoed", "back": "Dingen en gewoontes van vroeger die we willen bewaren. Bijvoorbeeld een oude molen of een dorpsfeest."},
+    {"front": "het standbeeld", "back": "Een beeld van een mens of een dier. Het is bijvoorbeeld gemaakt van steen of metaal en staat vaak op een voetstuk."},
+    {"front": "de straatnaam", "back": "De naam van een straat. Je ziet die vaak op een bordje, zoals Kerkstraat."},
+    {"front": "het monument", "back": "Een bijzonder bouwwerk dat we willen bewaren. Het vertelt iets over vroeger of herinnert aan een belangrijke persoon of gebeurtenis."},
+    {"front": "het gebouw", "back": "Een bouwwerk met muren en een dak. Mensen kunnen er wonen, werken of samenkomen."},
+    {"front": "de kunstcreatie", "back": "Een kunstwerk dat iemand zelf heeft bedacht en gemaakt. Bijvoorbeeld een schilderij of een kleurrijk beeld op het plein."},
+    {"front": "de plaatsnaam", "back": "De naam van een dorp of een stad. Grembergen is bijvoorbeeld een plaatsnaam."}
+  ]
+}
